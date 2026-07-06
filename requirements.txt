@@ -1,0 +1,26 @@
+# 微信AI伴侣 - Python依赖清单
+# 安装命令: pip install -r requirements.txt
+
+# 微信机器人框架
+kouri-chat>=0.1.0
+
+# Web框架
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# WebSocket与HTTP请求
+websockets>=12.0
+requests>=2.31.0
+
+# 语音处理(可选本地部署)
+# edge-tts>=6.1.0    # 免费TTS
+# openai-whisper>=20231117  # 本地ASR(需GPU)
+
+# 数据库与缓存(记忆系统)
+chromadb>=0.4.0
+
+# 环境配置
+dotenv>=0.9.9
+
+# 开发工具(可选)
+pytest>=8.0.0
